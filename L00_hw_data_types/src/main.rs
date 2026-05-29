@@ -2,10 +2,14 @@ fn main() {
     let name = String::from("Ronay");
     let last_name = String::from("Topal");
 
+    // with mut keyword we're giving the variable to be mutated in next lines of code
     let mut player_score = 51;
     player_score += 10;
 
     let _delta_time = 1.25;
+
+    // variable_name: <T> -> first the variable name, followed by semi colon then the type
+    // above signature defines the type of a variable
     let _delta_time:f32 = 1.25;
     let delta_time = 1.25f32;
 
@@ -25,20 +29,23 @@ fn main() {
     println!("Directory permission is {dir_permission:o} / {dir_permission}\n");
 
     // let salary = 1_234_000_233;
-    let gate_flag :u8 = 0b1010_0100;
+    let gate_flag: u8 = 0b1010_0100;
 
     println!("Gate flag is {gate_flag:b} / {gate_flag}\n");
 
     let is_active = true;
     println!("Is active: {is_active}\n");
 
-
     let first_char = 'a';
     println!("First Char is {first_char}\n");
 
+    // Tuple
     let config = (640, 480, String::from("Main Title"), false);
     println!("Config: {config:#?}\n");
 
+    // {:?} - Debug trait for complex types
+    // {:#?} - Debug trait prettified for complex types
+    // accessing elements using Dot notation .?
     let width = config.0;
     let height = config.1;
     let (w,h) = (width, height);

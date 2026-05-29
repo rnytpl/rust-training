@@ -29,12 +29,20 @@ fn main() {
 
     println!("{:?}", colors);
 
-    let codes :Vec<u8> = (50..=100).collect();
-
+    // Range literal, last number is inclusive
+    // = Means inclusive
+    // Exclusive is without equal '=' sign
+    let codes: Vec<u8> = (50..=100).collect();
+    let codes1: Vec<u8>= (50..=100).collect();
+    let codes2: Vec<u8> = (50..100).collect();
     println!("{:?}", codes);
+    println!("{:?}", codes1);
+    println!("{:?}", codes2);
 
-    let numbers = (1..=9).collect::<Vec<u8>>();
+    let numbers: Vec<u8> = (1..=9).collect();
 
+    // Extracts first two numbers starting from index 0 and to index 2 (exclusive)
+    // Cloning into a new vector variable first_two
     let first_two = numbers[0..2].to_vec();
 
     println!("{:?}", first_two);

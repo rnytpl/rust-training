@@ -5,9 +5,11 @@
       <sourceFolder url="file://$MODULE_DIR$/L00_hw_data_types/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/L01_Vectors/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/L02_String_Str/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/L03-Functions/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/L00_hw_data_types/target" />
       <excludeFolder url="file://$MODULE_DIR$/L01_Vectors/target" />
       <excludeFolder url="file://$MODULE_DIR$/L02_String_Str/target" />
+      <excludeFolder url="file://$MODULE_DIR$/L03-Functions/target" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

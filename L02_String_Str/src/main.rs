@@ -1,7 +1,11 @@
 fn main() {
-    let hero_name: &str = "Jean Claude Van Damme";
+    let mut hero_name: &str = "Jean Claude Van Damme";
     println!("Hero name: {hero_name}\n");
+    let hero_name1 = hero_name;
 
+    println!("{}", hero_name1.replace("Jean Claude Van Damme", "dadada"));
+    println!("{}", hero_name);
+    println!("{}", hero_name1);
     //  Manipulate string
     let short_name: String = hero_name.replace("Jean Claude Van Damme", "JCVD");
 
